@@ -1,0 +1,119 @@
+:root {
+  color-scheme: light;
+  --background: #f7f4ef;
+  --surface: #ffffff;
+  --text: #1f2933;
+  --muted: #5f6c7b;
+  --accent: #0f766e;
+  --accent-soft: #d7f3ee;
+  --border: #d8dee4;
+  --shadow: 0 20px 55px rgba(31, 41, 51, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background:
+    linear-gradient(135deg, rgba(15, 118, 110, 0.12), transparent 42%),
+    var(--background);
+}
+
+a {
+  color: var(--accent);
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  color: #115e59;
+}
+
+.page {
+  width: min(100% - 32px, 840px);
+  min-height: 100vh;
+  margin: 0 auto;
+  display: grid;
+  place-items: center;
+  padding: 48px 0;
+}
+
+.profile {
+  width: 100%;
+  padding: clamp(32px, 6vw, 64px);
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.75rem, 7vw, 5.25rem);
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+.role {
+  margin: 18px 0 0;
+  color: var(--muted);
+  font-size: clamp(1.05rem, 2vw, 1.3rem);
+}
+
+.details {
+  margin: 40px 0 0;
+  display: grid;
+  gap: 18px;
+}
+
+.detail {
+  display: grid;
+  grid-template-columns: 160px minmax(0, 1fr);
+  gap: 16px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+}
+
+.term {
+  margin: 0;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.value {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 640px) {
+  .page {
+    width: min(100% - 24px, 840px);
+    padding: 24px 0;
+  }
+
+  .profile {
+    padding: 28px 22px;
+  }
+
+  .detail {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+}
